@@ -33,11 +33,12 @@
 				<adlcp:location>metadata.xml</adlcp:location> 
 			</metadata>
 			
-			<file href="Event Planning Committee Toolkit - Slide 7.pdf"/>
+			<file href="29943Event-Day Operations Toolkit - Slide 17.pdf"/>
 		    <file href="index.html"/>
 			<file href="scormdriver.js"/>
 			<file href="browsersniff.js"/>
 			
+<file href="Event Planning Committee Toolkit - Slide 7.pdf"/> 
 <file href="Event Setup - Slide 15.pdf"/> 
 <file href="Event-Day Operations Toolkit - Slide 17.pdf"/> 
 <file href="Guide for the Volunteer Program - 13.pdf"/> 
@@ -54,7 +55,8 @@
 <file href="ar/30099.mp3"/> 
 <file href="ar/30102.mp3"/> 
 <file href="ar/30105.mp3"/> 
-<file href="ar/StAd0.mp3"/> 
+<file href="ar/KeyClick.mp3"/> 
+<file href="ar/StAd11.mp3"/> 
 <file href="assets/htmlimages/Answer_checkbox_correct.png"/> 
 <file href="assets/htmlimages/Answer_checkbox_incorrect.png"/> 
 <file href="assets/htmlimages/Answer_radio_correct.png"/> 
@@ -127,6 +129,7 @@
 <file href="dr/021982.jpg"/> 
 <file href="dr/021986.jpg"/> 
 <file href="dr/021988.jpg"/> 
+<file href="dr/021992.png"/> 
 <file href="dr/023890.jpg"/> 
 <file href="dr/023892.jpg"/> 
 <file href="dr/023894.jpg"/> 
@@ -148,6 +151,7 @@
 <file href="dr/029824.jpg"/> 
 <file href="dr/029826.jpg"/> 
 <file href="dr/029830.jpg"/> 
+<file href="dr/07028.jpg"/> 
 <file href="dr/07377.png"/> 
 <file href="dr/07605.png"/> 
 <file href="dr/07633.png"/> 
