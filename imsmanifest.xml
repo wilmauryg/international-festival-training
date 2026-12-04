@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest identifier="Course_ID1" version="1.0" 
+       xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+       xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                           http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd
+                           http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+	<metadata>
+		<schema>ADL SCORM</schema>
+		<schemaversion>1.2</schemaversion>
+		<adlcp:location>metadata.xml</adlcp:location> 
+	</metadata>
+	<organizations default="Course_ID1_ORG">
+		<organization identifier="Course_ID1_ORG">
+			<title>Captivate E-Learning Course</title>
+			<item identifier="Course_ID1_SCO" isvisible="true" identifierref="Course_ID1_SCO_RES">
+				<title>Course Object title</title>
+			</item>
+			<metadata>
+				<schema>ADL SCORM</schema>
+				<schemaversion>1.2</schemaversion>
+				<adlcp:location>metadata.xml</adlcp:location> 
+			</metadata>	
+		</organization>
+	</organizations>
+	<resources>
+		<resource identifier="Course_ID1_SCO_RES" type="webcontent" href="index.html" adlcp:scormtype="sco">
+			
+			<metadata>
+				<schema>ADL SCORM</schema>
+				<schemaversion>1.2</schemaversion>
+				<adlcp:location>metadata.xml</adlcp:location> 
+			</metadata>
+			
+			<file href="Event Planning Committee Toolkit - Slide 7.pdf"/>
+		    <file href="index.html"/>
+			<file href="scormdriver.js"/>
+			<file href="browsersniff.js"/>
+			
+<file href="Event Setup - Slide 15.pdf"/> 
+<file href="Event-Day Operations Toolkit - Slide 17.pdf"/> 
+<file href="Guide for the Volunteer Program - 13.pdf"/> 
+<file href="International Festival Event Guide - Slide 5.pdf"/> 
+<file href="Post-Event Evaluation & Continuous Improvement Toolkit - Slide 19.pdf"/> 
+<file href="School Event Communication & Promotion Guide - Slide 11.pdf"/> 
+<file href="School Event Coordinator Toolkit - Slide 9.pdf"/> 
+<file href="ar/30081.mp3"/> 
+<file href="ar/30084.mp3"/> 
+<file href="ar/30087.mp3"/> 
+<file href="ar/30090.mp3"/> 
+<file href="ar/30093.mp3"/> 
+<file href="ar/30096.mp3"/> 
+<file href="ar/30099.mp3"/> 
+<file href="ar/30102.mp3"/> 
+<file href="ar/30105.mp3"/> 
+<file href="ar/StAd0.mp3"/> 
+<file href="assets/htmlimages/Answer_checkbox_correct.png"/> 
+<file href="assets/htmlimages/Answer_checkbox_incorrect.png"/> 
+<file href="assets/htmlimages/Answer_radio_correct.png"/> 
+<file href="assets/htmlimages/Answer_radio_incorrect.png"/> 
+<file href="assets/htmlimages/Download_certificate_icon.svg"/> 
+<file href="assets/htmlimages/img_trans.gif"/> 
+<file href="assets/js/project.js"/> 
+<file href="dist/main.chunk.js"/> 
+<file href="dist/main.chunk.js.br"/> 
+<file href="dist/runtime-main.bundle.js"/> 
+<file href="dist/vendors-main.chunk.js"/> 
+<file href="dist/vendors-main.chunk.js.LICENSE.txt"/> 
+<file href="dist/vendors-main.chunk.js.br"/> 
+<file href="dr/010242.png"/> 
+<file href="dr/01077.svg"/> 
+<file href="dr/011102.png"/> 
+<file href="dr/011104.svg"/> 
+<file href="dr/011107.svg"/> 
+<file href="dr/011110.svg"/> 
+<file href="dr/011116.svg"/> 
+<file href="dr/011119.svg"/> 
+<file href="dr/01135.jpg"/> 
+<file href="dr/011446.jpeg"/> 
+<file href="dr/011448.jpeg"/> 
+<file href="dr/011450.jpeg"/> 
+<file href="dr/011452.jpeg"/> 
+<file href="dr/011454.jpeg"/> 
+<file href="dr/011550.svg"/> 
+<file href="dr/012016.jpeg"/> 
+<file href="dr/012873.svg"/> 
+<file href="dr/01389.svg"/> 
+<file href="dr/01422.png"/> 
+<file href="dr/01458.svg"/> 
+<file href="dr/015038.jpeg"/> 
+<file href="dr/015040.jpeg"/> 
+<file href="dr/015042.jpeg"/> 
+<file href="dr/015044.jpeg"/> 
+<file href="dr/015046.jpeg"/> 
+<file href="dr/01537.png"/> 
+<file href="dr/015478.png"/> 
+<file href="dr/01649.png"/> 
+<file href="dr/017492.png"/> 
+<file href="dr/017496.jpg"/> 
+<file href="dr/017498.jpg"/> 
+<file href="dr/017500.jpg"/> 
+<file href="dr/017502.jpg"/> 
+<file href="dr/01761.png"/> 
+<file href="dr/01873.png"/> 
+<file href="dr/01985.png"/> 
+<file href="dr/02043.svg"/> 
+<file href="dr/02063.svg"/> 
+<file href="dr/020704.svg"/> 
+<file href="dr/020707.svg"/> 
+<file href="dr/020713.svg"/> 
+<file href="dr/020716.svg"/> 
+<file href="dr/020721.jpg"/> 
+<file href="dr/020733.jpg"/> 
+<file href="dr/020735.jpg"/> 
+<file href="dr/020737.jpg"/> 
+<file href="dr/020739.jpg"/> 
+<file href="dr/02139.svg"/> 
+<file href="dr/02150.svg"/> 
+<file href="dr/021735.png"/> 
+<file href="dr/021837.svg"/> 
+<file href="dr/021970.png"/> 
+<file href="dr/021972.jpg"/> 
+<file href="dr/021974.jpg"/> 
+<file href="dr/021978.jpg"/> 
+<file href="dr/021980.jpg"/> 
+<file href="dr/021982.jpg"/> 
+<file href="dr/021986.jpg"/> 
+<file href="dr/021988.jpg"/> 
+<file href="dr/023890.jpg"/> 
+<file href="dr/023892.jpg"/> 
+<file href="dr/023894.jpg"/> 
+<file href="dr/023896.jpg"/> 
+<file href="dr/025250.jpg"/> 
+<file href="dr/025254.jpg"/> 
+<file href="dr/025262.png"/> 
+<file href="dr/025270.png"/> 
+<file href="dr/02727.png"/> 
+<file href="dr/02829.svg"/> 
+<file href="dr/028705.svg"/> 
+<file href="dr/028748.svg"/> 
+<file href="dr/02922.jpg"/> 
+<file href="dr/02924.jpg"/> 
+<file href="dr/02926.jpg"/> 
+<file href="dr/02928.jpg"/> 
+<file href="dr/029735.svg"/> 
+<file href="dr/029820.jpg"/> 
+<file href="dr/029824.jpg"/> 
+<file href="dr/029826.jpg"/> 
+<file href="dr/029830.jpg"/> 
+<file href="dr/07377.png"/> 
+<file href="dr/07605.png"/> 
+<file href="dr/07633.png"/> 
+<file href="dr/07661.png"/> 
+<file href="dr/07689.png"/> 
+<file href="dr/07717.png"/> 
+<file href="dr/07745.png"/> 
+<file href="dr/07790.svg"/> 
+<file href="dr/09803.svg"/> 
+<file href="dr/loading.gif"/> 
+<file href="goodbye.html"/> 
+<file href="index.html"/> 
+<file href="pools/244/244.js"/> 
+<file href="project.txt"/> 
+<file href="Utilities.js"/> 
+		</resource>
+	</resources>
+</manifest>
