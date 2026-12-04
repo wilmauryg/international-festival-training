@@ -10,8 +10,8 @@ textDirection:'ltr'
 Slide392:{
 lb:'',
 id:392,
-from:11596,
-to:11685,
+from:13612,
+to:13701,
 iols:0,
 i360qs:false,
 sdu:3,
@@ -30612,10 +30612,10 @@ uid:565,
 dn:'Slide565',
 visible:'1'
 },
-StAd12:{
-from:11776,
-to:13011,
-src:'ar/StAd11.mp3',
+StAd23:{
+from:13702,
+to:14937,
+src:'ar/StAd22.mp3',
 du:41280,
 saup:[{
 sn:547,
@@ -55106,9 +55106,9 @@ uid:601,
 dn:'Slide601',
 visible:'1'
 },
-StAd13:{
-from:11866,
-to:12737,
+StAd24:{
+from:13702,
+to:14573,
 src:'ar/30081.mp3',
 du:29142,
 saup:[{
@@ -65954,8 +65954,8 @@ visible:'1'
 si10328:{
 name:'Click_To_Reveal_Widget_2',
 type:1268,
-from:2563,
-to:3441,
+from:13702,
+to:14580,
 rp:0,
 rpa:0,
 mdi:'si10328c',
@@ -66141,8 +66141,8 @@ vb:[-5,-5,4,4]
 si10336:{
 name:'Text_212',
 type:1250,
-from:2563,
-to:3441,
+from:13702,
+to:14580,
 rp:0,
 rpa:0,
 mdi:'si10336c',
@@ -66172,7 +66172,7 @@ efph:{
 eflh:[],
 iflbx:false,
 ipflbx:true,
-text:'{"blocks":[{"key":"e3aua","text":"Building Your Team","type":"unstyled","depth":0,"inlineStyleRanges":[{"offset":0,"length":18,"style":"hlnk:"},{"offset":0,"length":18,"style":"hlnkt:wp"},{"offset":0,"length":18,"style":"textOutlineEnable:false"},{"offset":0,"length":18,"style":"opacity:1"},{"offset":0,"length":18,"style":"hlnke:true"},{"offset":0,"length":18,"style":"backgroundColor:unset"},{"offset":0,"length":18,"style":"defaultBackgroundColor:#E8D01B"},{"offset":0,"length":18,"style":"textHighlightEnable:false"},{"offset":0,"length":18,"style":"textShadowEnable:false"},{"offset":0,"length":18,"style":"overridden:false"}],"entityRanges":[],"data":{"presetId":"text-heading-3","listDepth":"0","listType":"S_Bullets08","listIndent":"100%","listSize":"100%","listColor":"#666666","overridden":"false","verticalAlign":"middle"}}],"entityMap":{}}',
+text:'{"blocks":[{"key":"e3aua","text":"Building Your Team","type":"unstyled","depth":0,"inlineStyleRanges":[{"offset":0,"length":18,"style":"hlnkt:wp"},{"offset":0,"length":18,"style":"textOutlineEnable:false"},{"offset":0,"length":18,"style":"opacity:1"},{"offset":0,"length":18,"style":"hlnke:true"},{"offset":0,"length":18,"style":"backgroundColor:unset"},{"offset":0,"length":18,"style":"defaultBackgroundColor:#E8D01B"},{"offset":0,"length":18,"style":"textHighlightEnable:false"},{"offset":0,"length":18,"style":"textShadowEnable:false"},{"offset":0,"length":18,"style":"overridden:false"},{"offset":0,"length":18,"style":"hlnk:"}],"entityRanges":[],"data":{"presetId":"text-heading-3","listDepth":"0","listType":"S_Bullets08","listIndent":"100%","listSize":"100%","listColor":"#666666","overridden":"false","verticalAlign":"middle"}}],"entityMap":{}}',
 autoGrow:false,
 tbqt:0,
 trin:0,
@@ -85448,8 +85448,8 @@ vb:[-2,-2,-1,-1]
 Slide637:{
 lb:'Building Your Team',
 id:637,
-from:2563,
-to:3441,
+from:13702,
+to:14580,
 iols:0,
 i360qs:false,
 sdu:29.3,
@@ -85559,9 +85559,9 @@ uid:637,
 dn:'Slide637',
 visible:'1'
 },
-StAd14:{
-from:12046,
-to:12923,
+StAd25:{
+from:13702,
+to:14579,
 src:'ar/30084.mp3',
 du:29323,
 saup:[{
@@ -112232,9 +112232,9 @@ uid:14220,
 dn:'Slide14220',
 visible:'1'
 },
-StAd15:{
-from:12136,
-to:12992,
+StAd26:{
+from:14581,
+to:15437,
 src:'ar/30087.mp3',
 du:28623,
 saup:[{
@@ -137423,9 +137423,9 @@ uid:709,
 dn:'Slide709',
 visible:'1'
 },
-StAd16:{
-from:12226,
-to:13103,
+StAd27:{
+from:14581,
+to:15458,
 src:'ar/30090.mp3',
 du:29311,
 saup:[{
@@ -163554,9 +163554,9 @@ uid:20703,
 dn:'Slide20703',
 visible:'1'
 },
-StAd17:{
-from:12316,
-to:13058,
+StAd28:{
+from:14581,
+to:15323,
 src:'ar/30093.mp3',
 du:24838,
 saup:[{
@@ -188926,9 +188926,9 @@ uid:781,
 dn:'Slide781',
 visible:'1'
 },
-StAd18:{
-from:12406,
-to:13223,
+StAd29:{
+from:14581,
+to:15398,
 src:'ar/30096.mp3',
 du:27295,
 saup:[{
@@ -213787,9 +213787,9 @@ uid:23887,
 dn:'Slide23887',
 visible:'1'
 },
-StAd19:{
-from:12496,
-to:13249,
+StAd30:{
+from:14581,
+to:15334,
 src:'ar/30099.mp3',
 du:25164,
 saup:[{
@@ -230678,9 +230678,9 @@ uid:853,
 dn:'Slide853',
 visible:'1'
 },
-StAd20:{
-from:13432,
-to:14231,
+StAd31:{
+from:14581,
+to:15380,
 src:'ar/30102.mp3',
 du:26739,
 saup:[{
@@ -303740,9 +303740,9 @@ uid:925,
 dn:'Slide925',
 visible:'1'
 },
-StAd21:{
-from:13612,
-to:14747,
+StAd32:{
+from:14581,
+to:15716,
 src:'ar/30105.mp3',
 du:37937,
 saup:[{
@@ -304261,7 +304261,7 @@ dsType:1,
 dsWidth:80
 }
 ,
-slideAudios:'StAd12,StAd13,StAd14,StAd15,StAd16,StAd17,StAd18,StAd19,StAd20,StAd21',
+slideAudios:'StAd23,StAd24,StAd25,StAd26,StAd27,StAd28,StAd29,StAd30,StAd31,StAd32',
 vestr:0,
 vim:0,
 slides:'Slide429,Slide547,Slide565,Slide7884,Slide601,Slide619,Slide30153,Slide637,Slide11458,Slide30448,Slide14220,Slide16328,Slide30555,Slide709,Slide18730,Slide30662,Slide20703,Slide21100,Slide30769,Slide781,Slide22355,Slide30876,Slide23887,Slide24259,Slide30983,Slide853,Slide25631,Slide31090,Slide26210,Slide25632,Slide26625,Slide26937,Slide27273,Slide27274,Slide28121,Slide27536,Slide28433,Slide11744,Slide925',
@@ -304338,7 +304338,7 @@ text:[]
 }
 ,{
 link:637,
-text:['""']
+text:['""','""']
 }
 ,{
 link:11458,
@@ -305616,7 +305616,7 @@ resources:['dr/010242.png','dr/01077.svg','dr/011102.png','dr/011104.svg','dr/01
 }
 ];
 cp.model.audioresources=[{
-slideID:1,
+slideID:0,
 ResourceList:{
 resources:['ar/KeyClick.mp3']
 }
@@ -305625,7 +305625,7 @@ resources:['ar/KeyClick.mp3']
 ,{
 slideID:3,
 ResourceList:{
-resources:['ar/StAd11.mp3']
+resources:['ar/StAd22.mp3']
 }
 
 }
@@ -305702,7 +305702,7 @@ cp.model.tocVideos=[
 ];
 cp.model.audios=[
 'ar/KeyClick.mp3',
-'ar/StAd11.mp3',
+'ar/StAd22.mp3',
 'ar/30081.mp3',
 'ar/30084.mp3',
 'ar/30087.mp3',
